@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bus Booking App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Bus Booking</h2>
+
+  <form id="bookingForm">
+    <input type="text" id="username" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="tel" id="phone" placeholder="Phone" required>
+
+    <select id="bus">
+      <option value="Bus 1">Bus 1</option>
+      <option value="Bus 2">Bus 2</option>
+      <option value="Bus 3">Bus 3</option>
+    </select>
+
+    <button type="submit">Book</button>
+  </form>
+
+  <h3>Filter</h3>
+  <select id="filter">
+    <option value="All">All</option>
+    <option value="Bus 1">Bus 1</option>
+    <option value="Bus 2">Bus 2</option>
+    <option value="Bus 3">Bus 3</option>
+  </select>
+
+  <ul id="bookingList"></ul>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
